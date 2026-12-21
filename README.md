@@ -2,72 +2,39 @@
 
 VS Code extension that brings a LunarVim-inspired, keyboard-driven workflow with Vim and Which Key keybindings.
 
+## Table of Contents
+
+- [Quick Start](#quick-start)
+- [Keybindings](#keybindings)
+  - [Buffers/Editors](#bufferseditors)
+  - [Debug](#debug)
+  - [Find & Replace](#find--replace)
+  - [Git](#git)
+  - [Insert](#insert)
+  - [LSP](#lsp)
+  - [Open](#open)
+  - [Peek](#peek)
+  - [Search](#search)
+  - [Show](#show)
+  - [Terminal](#terminal)
+  - [UI toggles](#ui-toggles)
+  - [Window](#window)
+  - [Others](#others)
+    - [Editor Navigation](#editor-navigation)
+    - [Explorer Navigation](#explorer-navigation)
+- [Configuration](#configuration)
+  - [Default Settings](#default-settings)
+  - [Change Shortcut](#change-shortcut)
+
 ## Quick Start
 
 Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fathulfahmy.lunarkeymap) or [Open VSX Registry](https://open-vsx.org/extension/fathulfahmy/lunarkeymap).
 
 ## Keybindings
 
-### Editor Navigation
+### Buffers/Editors
 
-| Key | Features | When |
-| --- | --- | --- |
-| `ctrl+h` | Move focus left |  |
-| `ctrl+j` | Move focus down |  |
-| `ctrl+k` | Move focus up |  |
-| `ctrl+k` | Focus active editor group | Terminal focused |
-| `ctrl+l` | Move focus right |  |
-| `ctrl+l` | Focus active editor group | Side bar focused |
-| `ctrl+j` | Next suggestion | Suggestions visible |
-| `ctrl+k` | Previous suggestion | Suggestions visible |
-| `ctrl+j` | Next quick open item | Quick Open |
-| `ctrl+k` | Previous quick open item | Quick Open |
-| `alt+j` | Focus terminal | Terminal not focused |
-| `shift+ctrl+e` | Find with selection |  |
-| `shift+;` | Previous suggestion | Tab completion on |
-| `tab` | Next editor | Vim Normal mode |
-| `shift+tab` | Previous editor | Vim Normal mode |
-| `ctrl+shift+t` | Toggle panel |  |
-| `ctrl+shift+t` | Focus terminal | Terminal not focused |
-| `ctrl+shift+l` | Increase editor size |  |
-| `ctrl+shift+h` | Decrease editor size |  |
-| `ctrl+space` | Open shortcut menu |  |
-
-### Explorer Navigation
-
-| Key | Features |
-| --- | --- |
-| `ctrl+e` | Open explorer |
-| `h` | Collapse list |
-| `j` | Move down |
-| `k` | Move up |
-| `l` | Select list item |
-| `o` | Toggle expand |
-| `a` | Add new file |
-| `shift+a` | Add new folder |
-| `r` | Rename file |
-| `enter` | Select file |
-| `d` | Delete file |
-| `y` | Copy file |
-| `x` | Cut file |
-| `p` | Paste file |
-| `v` | Open to side |
-
-### Menu (Common)
-
-| Key | Features |
-| --- | --- |
-| `ctrl+space+;` | Commands |
-| `ctrl+space+/` | Comment |
-| `ctrl+space+?` | View All References |
-| `ctrl+space+e` | Toggle Explorer |
-| `ctrl+space+h` | Split Horizontal |
-| `ctrl+space+m` | minimap |
-| `ctrl+space+v` | Split Vertical |
-| `ctrl+space+x` | Extensions |
-| `ctrl+space+z` | Toggle zen mode |
-
-### Menu (Buffers/Editors)
+![Buffers/Editors](docs/buffers-editors.gif)
 
 | Key | Features |
 | --- | --- |
@@ -84,7 +51,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+b+u` | Reopen closed editor |
 | `ctrl+space+b+y` | Copy buffer to clipboard |
 
-### Menu (Debug)
+### Debug
+
+![Debug](docs/debug.gif)
 
 | Key | Features |
 | --- | --- |
@@ -104,7 +73,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+d+w` | Focus on watch window |
 | `ctrl+space+d+W` | Add to watch |
 
-### Menu (Find & Replace)
+### Find & Replace
+
+![Find & Replace](docs/find-replace.gif)
 
 | Key | Features |
 | --- | --- |
@@ -112,7 +83,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+f+s` | Symbol |
 | `ctrl+space+f+p` | Project |
 
-### Menu (Git)
+### Git
+
+![Git](docs/git.gif)
 
 | Key | Features |
 | --- | --- |
@@ -134,7 +107,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+g+T` | Delete Tag |
 | `ctrl+space+g+U` | Unstage |
 
-### Menu (Insert)
+### Insert
+
+![Insert](docs/insert.gif)
 
 | Key | Features |
 | --- | --- |
@@ -142,7 +117,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+i+k` | Insert line above |
 | `ctrl+space+i+s` | Insert snippet |
 
-### Menu (LSP)
+### LSP
+
+![LSP](docs/lsp.gif)
 
 | Key | Features |
 | --- | --- |
@@ -166,7 +143,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+l+s` | Go To Symbol |
 | `ctrl+space+l+S` | Show All Symbols |
 
-### Menu (Open)
+### Open
+
+![Open](docs/open.gif)
 
 | Key | Features |
 | --- | --- |
@@ -175,7 +154,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+o+f` | File |
 | `ctrl+space+o+w` | Workspace |
 
-### Menu (Peek)
+### Peek
+
+![Peek](docs/peek.gif)
 
 | Key | Features |
 | --- | --- |
@@ -186,14 +167,18 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+p+r` | References |
 | `ctrl+space+p+t` | Type Definition |
 
-### Menu (Search)
+### Search
+
+![Search](docs/search.gif)
 
 | Key | Features |
 | --- | --- |
 | `ctrl+space+s+f` | files |
 | `ctrl+space+s+t` | text |
 
-### Menu (Show)
+### Show
+
+![Show](docs/show.gif)
 
 | Key | Features |
 | --- | --- |
@@ -207,7 +192,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+S+o` | Show output |
 | `ctrl+space+S+d` | Show debug console |
 
-### Menu (Terminal)
+### Terminal
+
+![Terminal](docs/terminal.gif)
 
 | Key | Features |
 | --- | --- |
@@ -215,7 +202,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+t+t` | Toggle Terminal |
 | `ctrl+space+t+T` | Focus Terminal |
 
-### Menu (UI toggles)
+### UI toggles
+
+![UI toggles](docs/ui-toggles.gif)
 
 | Key | Features |
 | --- | --- |
@@ -227,7 +216,9 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+u+m` | Toggle maximized panel |
 | `ctrl+space+u+t` | Toggle tab visibility |
 
-### Menu (Window)
+### Window
+
+![Window](docs/window.gif)
 
 | Key | Features |
 | --- | --- |
@@ -243,6 +234,71 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 | `ctrl+space+w+z` | Combine all editors |
 | `ctrl+space+w+d` | Close editor group |
 | `ctrl+space+w+x` | Close all editor groups |
+
+### Others
+
+![Others](docs/others.gif)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+;` | Commands |
+| `ctrl+space+/` | Comment |
+| `ctrl+space+?` | View All References |
+| `ctrl+space+e` | Toggle Explorer |
+| `ctrl+space+h` | Split Horizontal |
+| `ctrl+space+m` | minimap |
+| `ctrl+space+v` | Split Vertical |
+| `ctrl+space+x` | Extensions |
+| `ctrl+space+z` | Toggle zen mode |
+
+#### Editor Navigation
+
+![Editor Navigation](docs/editor-navigation.gif)
+
+| Key | Features | When |
+| --- | --- | --- |
+| `ctrl+h` | Move focus left |  |
+| `ctrl+j` | Move focus down |  |
+| `ctrl+k` | Move focus up |  |
+| `ctrl+k` | Focus active editor group | Terminal focused |
+| `ctrl+l` | Move focus right |  |
+| `ctrl+l` | Focus active editor group | Side bar focused |
+| `ctrl+j` | Next suggestion | Suggestions visible |
+| `ctrl+k` | Previous suggestion | Suggestions visible |
+| `ctrl+j` | Next quick open item | Quick Open |
+| `ctrl+k` | Previous quick open item | Quick Open |
+| `alt+j` | Focus terminal | Terminal not focused |
+| `shift+ctrl+e` | Find with selection |  |
+| `shift+;` | Previous suggestion | Tab completion on |
+| `tab` | Next editor | Vim Normal mode |
+| `shift+tab` | Previous editor | Vim Normal mode |
+| `ctrl+shift+t` | Toggle panel |  |
+| `ctrl+shift+t` | Focus terminal | Terminal not focused |
+| `ctrl+shift+l` | Increase editor size |  |
+| `ctrl+shift+h` | Decrease editor size |  |
+| `ctrl+space` | Open shortcuts |  |
+
+#### Explorer Navigation
+
+![Explorer Navigation](docs/explorer-navigation.gif)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+e` | Open explorer |
+| `h` | Collapse list |
+| `j` | Move down |
+| `k` | Move up |
+| `l` | Select list item |
+| `o` | Toggle expand |
+| `a` | Add new file |
+| `shift+a` | Add new folder |
+| `r` | Rename file |
+| `enter` | Select file |
+| `d` | Delete file |
+| `y` | Copy file |
+| `x` | Cut file |
+| `p` | Paste file |
+| `v` | Open to side |
 
 ## Configuration
 
@@ -269,7 +325,7 @@ Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.co
 }
 ```
 
-### Change Menu Shortcut
+### Change Shortcut
 
 1. Open the command palette (`ctrl+shift+p`) and open Keyboard Shortcuts (JSON).
 2. Add your keybinding, replacing `ctrl+space` with your preferred shortcut (for example `ctrl+w`):
