@@ -1,346 +1,322 @@
+# Lunar Keymap
 
+VS Code extension that brings a LunarVim-inspired, keyboard-driven workflow with Vim and Which Key keybindings.
 
-<a id="readme-top"></a>
+## Quick Start
 
-<!-- PROJECT SHIELDS -->
+Install from the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fathulfahmy.lunarkeymap) or [Open VSX Registry](https://open-vsx.org/extension/fathulfahmy/lunarkeymap).
 
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-<!-- PROJECT LOGO -->
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/fathulfahmy/lunarkeymap">
-    <img src="docs/logo.png" alt="Logo" width="80" height="80">
-  </a>
-
-  <h3 align="center">Lunar Keymap</h3>
-
-  <p align="center">
-    Enhancing developer experience by enabling a keyboard-driven workflow. Inspired by LunarVim.
-    <br />
-    <br />
-    <a href="https://github.com/fathulfahmy/lunarkeymap/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
-    &middot;
-    <a href="https://github.com/fathulfahmy/lunarkeymap/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
-  </p>
-</div>
-
-<!-- TABLE OF CONTENTS -->
-
-## Table of Contents
-
-<ol>
-  <li><a href="#about-the-project">About The Project</a></li>
-  <li>
-    <a href="#getting-started">Getting Started</a>
-    <ul>
-      <li><a href="#prerequisites">Prerequisites</a></li>
-      <li><a href="#installation">Installation</a></li>
-    </ul>
-  </li>
-  <li>
-    <a href="#usage">Usage</a>
-    <ul>
-      <li><a href="#editor-navigation">Editor Navigation</a></li>
-      <li><a href="#explorer-navigation">Explorer Navigation</a></li>
-      <li><a href="#menu-common">Menu (Common)</a></li>
-      <li><a href="#menu-editor">Menu (Editor)</a></li>
-      <li><a href="#menu-others">Menu (Others)</a></li>
-      <li><a href="#default-settings">Default Settings</a></li>
-      <li><a href="#change-menu-shortcut">Change Menu Shortcut</a></li>
-    </ul>
-  </li>
-  <li><a href="#known-issues">Known Issues</a></li>
-  <li><a href="#contributing">Contributing</a></li>
-  <li><a href="#license">License</a></li>
-  <li><a href="#contact">Contact</a></li>
-  <li><a href="#acknowledgments">Acknowledgments</a></li>
-</ol>
-
-<!-- ABOUT THE PROJECT -->
-
-## About The Project
-
-<img src="docs/banner.png" />
-
-LunarKeymap is a Visual Studio Code extension to enhance developer experience by enabling a keyboard-driven workflow. Features include code editor navigation, file and folder creation, component visibility toggles, debugging and git keybindings, and many more.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- GETTING STARTED -->
-
-## Getting Started
-
-### Prerequisites
-
-- Visual Studio Code >= 1.74.0
-
-### Installation
-
-Install LunarKeymap via [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=fathulfahmy.lunarkeymap).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- USAGE EXAMPLES -->
-
-## Usage
-
-Full list of shortcuts are available on `Feature Contributions`.
+## Keybindings
 
 ### Editor Navigation
 
-![Demo](docs/workspace1.gif)
-
-| Key         | Features              |
-| ----------- | --------------------- |
-| `ctrl+h`    | Move focus left       |
-| `ctrl+j`    | Move focus down       |
-| `ctrl+k`    | Move focus up         |
-| `ctrl+l`    | Move focus right      |
-| `alt+j`     | Move focus terminal   |
-| `tab`       | Cycle next editor     |
-| `shift+tab` | Cycle previous editor |
-
-![Demo](docs/workspace2.gif)
-
-| Key            | Features                            |
-| -------------- | ----------------------------------- |
-| `ctrl+j`       | Cycle next suggestion or option     |
-| `ctrl+k`       | Cycle previous suggestion or option |
-| `ctrl+shift+h` | Increase editor size                |
-| `ctrl+shift+l` | Decrease editor size                |
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+| Key | Features | When |
+| --- | --- | --- |
+| `ctrl+h` | Move focus left |  |
+| `ctrl+j` | Move focus down |  |
+| `ctrl+k` | Move focus up |  |
+| `ctrl+k` | Focus active editor group | Terminal focused |
+| `ctrl+l` | Move focus right |  |
+| `ctrl+l` | Focus active editor group | Side bar focused |
+| `ctrl+j` | Next suggestion | Suggestions visible |
+| `ctrl+k` | Previous suggestion | Suggestions visible |
+| `ctrl+j` | Next quick open item | Quick Open |
+| `ctrl+k` | Previous quick open item | Quick Open |
+| `alt+j` | Focus terminal | Terminal not focused |
+| `shift+ctrl+e` | Find with selection |  |
+| `shift+;` | Previous suggestion | Tab completion on |
+| `tab` | Next editor | Vim Normal mode |
+| `shift+tab` | Previous editor | Vim Normal mode |
+| `ctrl+shift+t` | Toggle panel |  |
+| `ctrl+shift+t` | Focus terminal | Terminal not focused |
+| `ctrl+shift+l` | Increase editor size |  |
+| `ctrl+shift+h` | Decrease editor size |  |
+| `ctrl+space` | Open shortcut menu |  |
 
 ### Explorer Navigation
 
-![Demo](docs/explorer1.gif)
-
-| Key      | Features      |
-| -------- | ------------- |
+| Key | Features |
+| --- | --- |
 | `ctrl+e` | Open explorer |
-| `h`      | Collapse list |
-| `j`      | Move down     |
-| `k`      | Move up       |
-| `l`      | Expand list   |
-| `o`      | Expand list   |
-
-![Demo](docs/explorer2.gif)
-
-| Key       | Features       |
-| --------- | -------------- |
-| `a`       | Add new file   |
+| `h` | Collapse list |
+| `j` | Move down |
+| `k` | Move up |
+| `l` | Select list item |
+| `o` | Toggle expand |
+| `a` | Add new file |
 | `shift+a` | Add new folder |
-| `d`       | Delete file    |
-| `x`       | Cut file       |
-| `y`       | Copy file      |
-| `p`       | Paste file     |
-| `r`       | Rename file    |
-| `enter`   | Select file    |
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+| `r` | Rename file |
+| `enter` | Select file |
+| `d` | Delete file |
+| `y` | Copy file |
+| `x` | Cut file |
+| `p` | Paste file |
+| `v` | Open to side |
 
 ### Menu (Common)
 
-![Demo](docs/whichkey1.gif)
+| Key | Features |
+| --- | --- |
+| `ctrl+space+;` | Commands |
+| `ctrl+space+/` | Comment |
+| `ctrl+space+?` | View All References |
+| `ctrl+space+e` | Toggle Explorer |
+| `ctrl+space+h` | Split Horizontal |
+| `ctrl+space+m` | minimap |
+| `ctrl+space+v` | Split Vertical |
+| `ctrl+space+x` | Extensions |
+| `ctrl+space+z` | Toggle zen mode |
 
-| Key            | Features                  |
-| -------------- | ------------------------- |
-| `ctrl+space`   | Open shortcut menu        |
-| `ctrl+space+;` | Open command palette      |
-| `ctrl+space+/` | Toggle comment            |
-| `ctrl+space+?` | View all references       |
-| `ctrl+space+e` | Toggle file explorer      |
-| `ctrl+space+h` | Horizontally split editor |
-| `ctrl+space+v` | Vertically split editor   |
-| `ctrl+space+m` | Toggle minimap            |
-| `ctrl+space+x` | View extensions           |
-| `ctrl+space+z` | Toggle zen mode           |
+### Menu (Buffers/Editors)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+| Key | Features |
+| --- | --- |
+| `ctrl+space+b+b` | Show all buffers/editors |
+| `ctrl+space+b+d` | Close active editor |
+| `ctrl+space+b+h` | Move editor into left group |
+| `ctrl+space+b+j` | Move editor into below group |
+| `ctrl+space+b+k` | Move editor into above group |
+| `ctrl+space+b+l` | Move editor into right group |
+| `ctrl+space+b+x` | Close other editors |
+| `ctrl+space+b+n` | Next editor |
+| `ctrl+space+b+p` | Previous editor |
+| `ctrl+space+b+N` | New untitled editor |
+| `ctrl+space+b+u` | Reopen closed editor |
+| `ctrl+space+b+y` | Copy buffer to clipboard |
 
-### Menu (Editor)
+### Menu (Debug)
 
-![Demo](docs/whichkey2.gif)
+| Key | Features |
+| --- | --- |
+| `ctrl+space+d+d` | Start debug |
+| `ctrl+space+d+S` | Stop debug |
+| `ctrl+space+d+c` | Continue debug |
+| `ctrl+space+d+p` | Pause debug |
+| `ctrl+space+d+r` | Run without debugging |
+| `ctrl+space+d+R` | Restart debug |
+| `ctrl+space+d+i` | Step into |
+| `ctrl+space+d+s` | Step over |
+| `ctrl+space+d+o` | Step out |
+| `ctrl+space+d+b` | Toggle breakpoint |
+| `ctrl+space+d+B` | Toggle inline breakpoint |
+| `ctrl+space+d+j` | Jump to cursor |
+| `ctrl+space+d+v` | REPL |
+| `ctrl+space+d+w` | Focus on watch window |
+| `ctrl+space+d+W` | Add to watch |
 
-| Key              | Features                           |
-| ---------------- | ---------------------------------- |
-| `ctrl+space`     | Open shortcut menu                 |
-| `ctrl+space+b+n` | Cycle next editor                  |
-| `ctrl+space+b+p` | Cycle previous editor              |
-| `ctrl+space+b+d` | Close current editor               |
-| `ctrl+space+b+u` | Reopen closed editor               |
-| `ctrl+space+b+x` | Close other editors                |
-| `ctrl+space+b+N` | Open new editor                    |
-| `ctrl+space+b+y` | Copy editor to clipboard           |
-| `ctrl+space+b+h` | Move current editor to left group  |
-| `ctrl+space+b+j` | Move current editor to below group |
-| `ctrl+space+b+k` | Move current editor to above group |
-| `ctrl+space+b+l` | Move current editor to right group |
+### Menu (Find & Replace)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+| Key | Features |
+| --- | --- |
+| `ctrl+space+f+f` | File |
+| `ctrl+space+f+s` | Symbol |
+| `ctrl+space+f+p` | Project |
 
-### Menu (Others)
+### Menu (Git)
 
-- Buffer `b`
-- Debug `d`
-- Find & Replace `f`
-- Git `g`
-- LSP `l`
-- Open `o`
-- Peek `p`
-- Terminal `t`
-- UI toggles `u`
-- Window `w`
+| Key | Features |
+| --- | --- |
+| `ctrl+space+g+a` | Stage |
+| `ctrl+space+g+b` | Checkout |
+| `ctrl+space+g+c` | Commit |
+| `ctrl+space+g+d` | Delete Branch |
+| `ctrl+space+g+f` | Fetch |
+| `ctrl+space+g+F` | Pull From |
+| `ctrl+space+g+h` | History |
+| `ctrl+space+g+i` | Init |
+| `ctrl+space+g+j` | Next Change |
+| `ctrl+space+g+k` | Previous Change |
+| `ctrl+space+g+m` | Merge |
+| `ctrl+space+g+p` | Publish |
+| `ctrl+space+g+P` | Pull |
+| `ctrl+space+g+s` | Stash |
+| `ctrl+space+g+t` | Create Tag |
+| `ctrl+space+g+T` | Delete Tag |
+| `ctrl+space+g+U` | Unstage |
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+### Menu (Insert)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+i+j` | Insert line below |
+| `ctrl+space+i+k` | Insert line above |
+| `ctrl+space+i+s` | Insert snippet |
+
+### Menu (LSP)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+l+;` | Refactor |
+| `ctrl+space+l+a` | Auto Fix |
+| `ctrl+space+l+d` | Definition |
+| `ctrl+space+l+D` | Declaration |
+| `ctrl+space+l+e` | Errors |
+| `ctrl+space+l+f` | Format |
+| `ctrl+space+l+i` | Implementation |
+| `ctrl+space+l+l` | Code Lens |
+| `ctrl+space+l+n` | Next Problem |
+| `ctrl+space+l+N` | Next Problem (Project) |
+| `ctrl+space+l+o` | Outline |
+| `ctrl+space+l+p` | Prev Problem |
+| `ctrl+space+l+P` | Prev Problem (Project) |
+| `ctrl+space+l+q` | Quick Fix |
+| `ctrl+space+l+r` | References |
+| `ctrl+space+l+R` | Rename |
+| `ctrl+space+l+v` | View All References |
+| `ctrl+space+l+s` | Go To Symbol |
+| `ctrl+space+l+S` | Show All Symbols |
+
+### Menu (Open)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+o+d` | Directory |
+| `ctrl+space+o+r` | Recent |
+| `ctrl+space+o+f` | File |
+| `ctrl+space+o+w` | Workspace |
+
+### Menu (Peek)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+p+d` | Definition |
+| `ctrl+space+p+D` | Declaration |
+| `ctrl+space+p+i` | Implementation |
+| `ctrl+space+p+p` | Toggle Focus |
+| `ctrl+space+p+r` | References |
+| `ctrl+space+p+t` | Type Definition |
+
+### Menu (Search)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+s+f` | files |
+| `ctrl+space+s+t` | text |
+
+### Menu (Show)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+S+e` | Show explorer |
+| `ctrl+space+S+s` | Show search |
+| `ctrl+space+S+g` | Show source control |
+| `ctrl+space+S+t` | Show test |
+| `ctrl+space+S+r` | Show remote explorer |
+| `ctrl+space+S+x` | Show extensions |
+| `ctrl+space+S+p` | Show problem |
+| `ctrl+space+S+o` | Show output |
+| `ctrl+space+S+d` | Show debug console |
+
+### Menu (Terminal)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+t+N` | New Terminal |
+| `ctrl+space+t+t` | Toggle Terminal |
+| `ctrl+space+t+T` | Focus Terminal |
+
+### Menu (UI toggles)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+u+a` | Toggle activity bar visibility |
+| `ctrl+space+u+b` | Toggle side bar visibility |
+| `ctrl+space+u+j` | Toggle panel visibility |
+| `ctrl+space+u+f` | Toggle full screen |
+| `ctrl+space+u+s` | Select theme |
+| `ctrl+space+u+m` | Toggle maximized panel |
+| `ctrl+space+u+t` | Toggle tab visibility |
+
+### Menu (Window)
+
+| Key | Features |
+| --- | --- |
+| `ctrl+space+w+W` | Focus previous editor group |
+| `ctrl+space+w+h` | Move editor group left |
+| `ctrl+space+w+j` | Move editor group down |
+| `ctrl+space+w+k` | Move editor group up |
+| `ctrl+space+w+l` | Move editor group right |
+| `ctrl+space+w+t` | Toggle editor group sizes |
+| `ctrl+space+w+m` | Maximize editor group |
+| `ctrl+space+w+M` | Maximize editor group and hide side bar |
+| `ctrl+space+w+=` | Reset editor group sizes |
+| `ctrl+space+w+z` | Combine all editors |
+| `ctrl+space+w+d` | Close editor group |
+| `ctrl+space+w+x` | Close all editor groups |
+
+## Configuration
 
 ### Default Settings
 
 ```json
-"vim.useSystemClipboard": true,
-"vim.useCtrlKeys": true,
-"vim.easymotion": true,
-"vim.incsearch": true,
-"vim.hlsearch": true,
-"vim.sneak": true,
-"vim.handleKeys": {
-  "<C-space>": false,
-  "<C-e>": false,
-  "<C-h>": false,
-  "<C-j>": false,
-  "<C-k>": false,
-  "<C-l>": false,
-  "<C-d>": true
+{
+  "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.easymotion": true,
+  "vim.incsearch": true,
+  "vim.hlsearch": true,
+  "vim.sneak": true,
+  "vim.handleKeys": {
+    "<C-space>": false,
+    "<C-e>": false,
+    "<C-h>": false,
+    "<C-j>": false,
+    "<C-k>": false,
+    "<C-l>": false,
+    "<C-d>": true
+  },
+  "whichkey.sortOrder": "alphabetically"
 }
 ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 ### Change Menu Shortcut
 
-1. Open command palette `ctrl+shift+p`
-2. Open Keyboard Shortcuts (JSON)
-3. Add
+1. Open the command palette (`ctrl+shift+p`) and open Keyboard Shortcuts (JSON).
+2. Add your keybinding, replacing `ctrl+space` with your preferred shortcut (for example `ctrl+w`):
 
 ```json
 [
   {
     "key": "ctrl+space",
     "command": "whichkey.show"
-  },
-
-  // replace ctrl+space with your keybinding e.g.
-
-  {
-    "key": "ctrl+w",
-    "command": "whichkey.show"
   }
 ]
 ```
 
-4. Save file `ctrl+s`
-5. Open command palette `ctrl+shift+p`
-6. Open User Settings (JSON)
-7. Add
+3. Save the file (`ctrl+s`).
+4. Open the command palette (`ctrl+shift+p`) and open User Settings (JSON).
+5. Add the matching key to `vim.handleKeys`, replacing `<C-space>` with your shortcut (for example `<C-w>`):
 
 ```json
 "vim.handleKeys": {
-  "<C-space>": false,
-},
-
-// replace ctrl+space with your keybinding e.g.
-
-"vim.handleKeys": {
-  "<C-w>": false,
-},
+  "<C-space>": false
+}
 ```
 
-8. Save user settings `ctrl+s`
+6. Save the user settings (`ctrl+s`).
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## Communication
 
-<!-- KNOWN ISSUES -->
-
-## Known Issues
-
-This extension does not currently support VS Code's Vim Neovim mode or any other Neovim extensions. To use Neovim within VS Code, both VS Code and the user's Neovim configuration must be set up. Since VS Code extensions do not have direct access to external applications such as Neovim, additional configuration is required for integration.
-
-For detailed guidance on embedding Neovim in VS Code, refer to [Chris Chiarulli's tutorial](https://www.youtube.com/watch?v=g4dXZ0RQWdw).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- CONTRIBUTING -->
+[GitHub Discussions](https://github.com/fathulfahmy/lunarkeymap/discussions) and [LinkedIn](https://www.linkedin.com/in/fathulfahmy) are available.
 
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+Contributions Welcome! You can contribute in the following ways.
 
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
+- Create an Issue - Propose a new feature. Report a bug.
+- Share - Share your thoughts on blog, social media, and others.
+- Sponsor - Support the maintainers through GitHub Sponsors: [@fathulfahmy](https://github.com/sponsors/fathulfahmy).
 
-1. Go to LunarKeymap [GitHub repository](https://github.com/fathulfahmy/lunarkeymap).
-2. Open [package.json](https://github.com/fathulfahmy/lunarkeymap/blob/main/package.json).
-3. Add JSON object to `contributes.configurationDefaults` or `contributes.keybindings`.
-4. Open a pull request.
+For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-### Top contributors:
+## Contributors
 
-<a href="https://github.com/fathulfahmy/lunarkeymap/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=fathulfahmy/lunarkeymap" alt="contrib.rocks image" />
-</a>
+Thanks to [all contributors](https://github.com/fathulfahmy/lunarkeymap/graphs/contributors)!
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+## Authors
 
-<!-- LICENSE -->
+Fathul Fahmy https://github.com/fathulfahmy
 
 ## License
 
-Distributed under the MIT License. See `LICENSE.md` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- CONTACT -->
-
-## Contact
-
-Fathul Fahmy - [@fathulfahmy](https://linkedin.com/in/fathulfahmy) - mfathulfahmy@gmail.com
-
-Download Link: [https://marketplace.visualstudio.com/items?itemName=fathulfahmy.lunarkeymap](https://marketplace.visualstudio.com/items?itemName=fathulfahmy.lunarkeymap)
-
-Project Link: [https://github.com/fathulfahmy/lunarkeymap](https://github.com/fathulfahmy/lunarkeymap)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- ACKNOWLEDGMENTS -->
-
-## Acknowledgments
-
-- [LunarVim](https://github.com/LunarVim/LunarVim/tree/4625145d0278d4a039e55c433af9916d93e7846a/utils/vscode_config)
-- [Christian Chiarulli](https://www.youtube.com/watch?v=g4dXZ0RQWdw)
-- [Joaquin Varela](https://www.youtube.com/watch?v=Vkm4bc2Y0AA&t=215s)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-[contributors-shield]: https://img.shields.io/github/contributors/fathulfahmy/lunarkeymap.svg?style=for-the-badge
-[contributors-url]: https://github.com/fathulfahmy/lunarkeymap/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/fathulfahmy/lunarkeymap.svg?style=for-the-badge
-[forks-url]: https://github.com/fathulfahmy/lunarkeymap/network/members
-[stars-shield]: https://img.shields.io/github/stars/fathulfahmy/lunarkeymap.svg?style=for-the-badge
-[stars-url]: https://github.com/fathulfahmy/lunarkeymap/stargazers
-[issues-shield]: https://img.shields.io/github/issues/fathulfahmy/lunarkeymap.svg?style=for-the-badge
-[issues-url]: https://github.com/fathulfahmy/lunarkeymap/issues
-[license-shield]: https://img.shields.io/github/license/fathulfahmy/lunarkeymap.svg?style=for-the-badge
-[license-url]: https://github.com/fathulfahmy/lunarkeymap/blob/master/LICENSE.md
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/fathulfahmy
+Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
